@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+qdrant-client==1.13.3
+google-genai==1.10.0
+pyyaml==6.0.2
+python-dotenv==1.0.1
+rank-bm25==0.2.2
